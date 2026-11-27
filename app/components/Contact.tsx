@@ -36,7 +36,7 @@ export default function Contact() {
 
       <footer className="mt-10 flex flex-col gap-2 text-sm text-faint sm:flex-row sm:justify-between">
         <p>© {new Date().getFullYear()} {profile.name}</p>
-        <p>{profile.location} · Built with Next.js</p>
+        <p>{profile.location}</p>
       </footer>
     </section>
   );
