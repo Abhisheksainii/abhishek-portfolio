@@ -6,7 +6,7 @@ export default function Contact() {
     <section id="contact" className="mx-auto max-w-6xl px-4 pb-10 pt-16 sm:px-6 sm:pt-24">
       <Reveal>
         <div className="rounded-[28px] bg-fg px-6 py-14 text-bg sm:px-12 sm:py-20">
-          <p className="eyebrow !text-bg/60">04 · Contact</p>
+          <p className="eyebrow !text-bg/60">05 · Contact</p>
           <h2 className="mt-6 max-w-3xl text-4xl font-medium leading-[1.05] tracking-[-0.03em] sm:text-6xl">
             Have an app to build? <span className="font-serif font-normal italic text-accent">Let&apos;s talk.</span>
           </h2>

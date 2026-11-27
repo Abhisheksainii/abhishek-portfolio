@@ -8,8 +8,10 @@ export const profile = {
   role: "Mobile & full-stack developer",
   location: "Gurugram, India",
   email: "abhisheksaini1219@gmail.com",
-  // Add profile links here, e.g. { label: "GitHub", href: "https://github.com/<handle>" }
-  socials: [] as { label: string; href: string }[],
+  socials: [
+    { label: "GitHub", href: "https://github.com/Abhisheksainii" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/abhishek-saini-9885941bb/" },
+  ],
 };
 
 export const heroStats = [
@@ -85,7 +87,7 @@ export type Project = {
   href?: string;
   linkLabel?: string;
   features?: string[];
-  size?: "wide" | "tall" | "normal";
+  size?: "wide" | "wideLg" | "tall" | "normal";
 };
 
 export const projects: Project[] = [
@@ -142,17 +144,38 @@ export const projects: Project[] = [
     stack: ["Next.js", "node:sqlite", "GraphQL"],
   },
   {
+    name: "Adaelo",
+    kind: "Client · music platform",
+    summary:
+      "A music streaming platform connecting artists with their fans, patrons and collaborators. Flutter Web + Riverpod front end, Stripe payments and Firebase Cloud Functions.",
+    stack: ["Flutter", "Firebase", "Stripe", "Go", "PostgreSQL"],
+    href: "https://adaelo.com",
+    linkLabel: "adaelo.com",
+  },
+  {
+    name: "IIN App & Dashboard",
+    kind: "Client · community platform",
+    summary:
+      "India’s Impact Network connects young changemakers, students and founders with national-level opportunities. Mobile app plus an admin dashboard.",
+    stack: ["Flutter", "React", "TypeScript", "Firebase"],
+    href: "https://indiasimpactnetwork.com/",
+    linkLabel: "Visit",
+  },
+  {
+    name: "Ndjoyit",
+    kind: "Client · social app",
+    summary: "A community-focused social app with real-time updates and team collaboration features.",
+    stack: ["Flutter", "Firebase", "Google Cloud"],
+    href: "https://ndjoyit.tech/",
+    linkLabel: "Visit",
+  },
+  {
     name: "ASCENDANT",
     kind: "Personal project",
     summary:
       "An RPG where real life is the game: goals become quest lines, milestones become bosses with HP bars. A pure-TypeScript rules engine with 25 achievements and a next-quest recommender.",
     stack: ["TypeScript", "Next.js", "Pure game engine"],
-  },
-  {
-    name: "Adaelo",
-    kind: "Mobile app",
-    summary: "A Flutter app for licensing music for your next project: catalogue browsing, audio streaming and Firebase-backed accounts.",
-    stack: ["Flutter", "Firebase", "Audio streaming"],
+    size: "wideLg",
   },
 ];
 
@@ -171,10 +194,21 @@ export const experience = [
     role: "Mobile App Developer (Flutter)",
     period: "Sep 2023 to now",
     points: [
+      "Build Flutter apps for field-sales teams serving 50k+ users; mentor interns and run bi-weekly code reviews.",
       "Shipped a biometric face-detection unlock with Google ML Kit, cutting security breaches by 40% for enterprise clients.",
       "Migrated Provider to BLoC: 60% less memory and 35% better responsiveness.",
       "Offline-first storage, REST and Firebase (Auth, Firestore, Crashlytics, FCM) for low-network field teams.",
       "95% unit-test coverage, CI/CD and TestFlight pipelines, full Play Store and App Store release cycles.",
+    ],
+  },
+  {
+    org: "Adaelo",
+    role: "Full Stack Developer",
+    period: "2020 to 2022",
+    points: [
+      "Modular Flutter Web + Riverpod front end that cut bug reports 30%.",
+      "GitHub Actions CI/CD: 60% more frequent deploys, 20% faster.",
+      "Firestore query tuning cut read times 60%; Stripe integration cut checkout failures 30%.",
     ],
   },
   {
@@ -199,4 +233,25 @@ export const skills = [
   { group: "Backend", items: ["NestJS", "Node.js", "TypeScript", "PostgreSQL", "TypeORM", "Socket.IO", "REST & GraphQL"] },
   { group: "Shopify", items: ["Shopify Functions", "Checkout extensions", "Theme app extensions", "Admin API", "Gadget", "Polaris"] },
   { group: "Web & Ops", items: ["React", "Next.js", "Astro", "AWS", "Docker", "Cloudflare", "CI/CD"] },
+];
+
+export const testimonials = [
+  {
+    name: "Jonathan Bingham",
+    role: "CEO, Adaelo",
+    quote:
+      "I highly recommend Abhishek as a software developer! He demonstrates exceptional skill and attentiveness in his work and consistently delivers high-quality results. Abhishek is known for his swiftness, ensuring that tasks are completed efficiently without compromising on quality.",
+  },
+  {
+    name: "Edwin Brito",
+    role: "Marketing & Technology Consultant, Brito Designs",
+    quote:
+      "Working with Abhishek on the Eagle TIP project was a delight. He consistently delivered top-notch work, always meeting deadlines and budget targets. What really impressed me was his pivotal role in reviewing the project’s onboarding process.",
+  },
+  {
+    name: "Qurban Ali",
+    role: "COO, Ndjoyit",
+    quote:
+      "He'd delve into requests, find smart solutions, and break it down for the team, not just fixing the issue but making things even better. His technical skills, reliability, and fantastic team spirit make him a standout player.",
+  },
 ];

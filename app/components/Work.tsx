@@ -3,6 +3,7 @@ import Reveal from "./Reveal";
 
 const span: Record<NonNullable<Project["size"]>, string> = {
   wide: "sm:col-span-2",
+  wideLg: "lg:col-span-2",
   tall: "lg:row-span-2",
   normal: "",
 };
