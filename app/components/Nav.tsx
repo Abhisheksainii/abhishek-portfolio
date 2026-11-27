@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { profile } from "../data";
 
 const links = [
   { href: "#foodride", label: "FoodRide" },
@@ -70,12 +69,6 @@ export default function Nav() {
               </svg>
             )}
           </button>
-          <a
-            href={`mailto:${profile.email}`}
-            className="rounded-full bg-fg px-4 py-2 text-sm font-medium text-bg transition-opacity hover:opacity-85"
-          >
-            Hire me
-          </a>
         </div>
       </nav>
     </header>
